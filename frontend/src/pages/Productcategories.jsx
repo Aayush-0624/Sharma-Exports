@@ -61,28 +61,28 @@ export default function Categories() {
       ],
       image: "./copperr.png",
     },
-    {
-      name: "UBC Scrap",
-      path: "ubc",
-      items: [
-        "UBC Beverage Can Scrap",
-        "Compressed UBC Bale Scrap",
-        "Mixed Aluminium Can Scrap",
-        "Clean UBC Can Scrap",
-      ],
-      image: "./ubc.png",
-    },
-    {
-      name: "Aluminium Alloys",
-      path: "alloys",
-      items: [
-        "Aluminium Alloy Wheel Scrap",
-        "Aluminium Extrusion Scrap",
-        "Aluminium Sheet Scrap",
-        "Aluminium Casting Scrap",
-      ],
-      image: "./alloys.png",
-    },
+    // {
+    //   name: "UBC Scrap",
+    //   path: "ubc",
+    //   items: [
+    //     "UBC Beverage Can Scrap",
+    //     "Compressed UBC Bale Scrap",
+    //     "Mixed Aluminium Can Scrap",
+    //     "Clean UBC Can Scrap",
+    //   ],
+    //   image: "./ubc.png",
+    // },
+    // {
+    //   name: "Aluminium Alloys",
+    //   path: "alloys",
+    //   items: [
+    //     "Aluminium Alloy Wheel Scrap",
+    //     "Aluminium Extrusion Scrap",
+    //     "Aluminium Sheet Scrap",
+    //     "Aluminium Casting Scrap",
+    //   ],
+    //   image: "./alloys.png",
+    // },
     {
       name: "Brass Scrap",
       path: "brass",

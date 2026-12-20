@@ -46,6 +46,8 @@ Product: ${product.name}`;
       { id: 8, name: "Aluminium Dross", image: "/dross.jpeg" },
       { id: 9, name: "Aluminium Turning (Lochra)", image: "/locha.jpeg" },
       { id: 10, name: "Aluminium 6063 Grade", image: "/scrap6063.jpeg" },
+      { id: 15, name: "Aluminium Alloy Wheel Scrap", image: "/alloys.png" },
+      { id: 21, name: "Mixed Aluminium Can Scrap", image: "/mixedcans.png" },
     ],
 
     brass: [
@@ -54,16 +56,16 @@ Product: ${product.name}`;
       { id: 13, name: "Brass Turning Scrap", image: "/turning.png" },
       { id: 14, name: "Brass Casting Scrap", image: "/casting.png" },
     ],
-    alloys: [
-        { id: 15, name: "Aluminium Alloy Wheel Scrap", image: "/alloys.png" },
-        // { id: 16, name: "Aluminium Extrusion Scrap", image: "/extrusion.png" },
-        // { id: 17, name: "Aluminium Sheet Scrap", image: "/sheet.png" },
-        // { id: 18, name: "Aluminium Casting Scrap", image: "/casting.png" },
-    ],
+    // alloys: [
+    //     ,
+    //     // { id: 16, name: "Aluminium Extrusion Scrap", image: "/extrusion.png" },
+    //     // { id: 17, name: "Aluminium Sheet Scrap", image: "/sheet.png" },
+    //     // { id: 18, name: "Aluminium Casting Scrap", image: "/casting.png" },
+    // ],
     ubc:[
       // { id: 19, name: "UBC Beverage Can Scrap", image: "/ubc.png" },
       // { id: 20, name: "Compressed UBC Bale Scrap", image: "/compressedubc.png" },
-      { id: 21, name: "Mixed Aluminium Can Scrap", image: "/mixedcans.png" },
+      
       // { id: 22, name: "Clean UBC Can Scrap", image: "/cleancans.png" },
     ],
 
