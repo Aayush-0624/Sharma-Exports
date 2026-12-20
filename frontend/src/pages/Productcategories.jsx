@@ -10,10 +10,12 @@ export default function Categories() {
       items: [
         "Aluminium Ingots – 98% purity",
         "Aluminium Ingots – 97% purity",
-        "Aluminium Scrap (Wire Grade)",
+        "Aluminium  Wire Scrap ",
         "Aluminium Dross",
         "Aluminium Turning (Locha)",
         "Aluminium 6063 Grade",
+        "Aluminium Alloy Wheel Scrap",
+        "Mixed Aluminium Can Scrap",
       ],
       image: "./aluminium.png",
     },
@@ -137,7 +139,7 @@ export default function Categories() {
               </h2>
 
               <ul className="text-sm text-gray-300 space-y-1">
-                {cat.items.slice(0, 4).map((item, i) => (
+                {cat.items.slice(0, 8).map((item, i) => (
                   <li key={i}>• {item}</li>
                 ))}
               </ul>
