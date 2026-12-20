@@ -39,7 +39,7 @@ export default function Footer() {
         {/* Products */}
         <div>
           <h3 className="text-lg font-semibold mb-4">
-            Export Products
+            Import-Export Products
           </h3>
 
           <ul className="space-y-2 text-gray-400">
@@ -51,8 +51,8 @@ export default function Footer() {
             {/* <li>Engineering Products</li> */}
             {/* <li>Handicrafts & Textiles</li> */}
             <li>Brass Scrap</li>
-            <li>UBC Scrap</li>
-            <li>Aluminium Alloys</li>
+            {/* <li>UBC Scrap</li>
+            <li>Aluminium Alloys</li> */}
             <li>Copper Scrap</li>
 
 
