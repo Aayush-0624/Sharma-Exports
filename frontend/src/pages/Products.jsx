@@ -54,19 +54,31 @@ Product: ${product.name}`;
       { id: 13, name: "Brass Turning Scrap", image: "/turning.png" },
       { id: 14, name: "Brass Casting Scrap", image: "/casting.png" },
     ],
-
-    agriculture: [
-      { id: 15, name: "Rice", image: "/rice.png" },
-      { id: 16, name: "Wheat", image: "/wheat.png" },
+    alloys: [
+        { id: 15, name: "Aluminium Alloy Wheel Scrap", image: "/alloys.png" },
+        { id: 16, name: "Aluminium Extrusion Scrap", image: "/extrusion.png" },
+        { id: 17, name: "Aluminium Sheet Scrap", image: "/sheet.png" },
+        { id: 18, name: "Aluminium Casting Scrap", image: "/casting.png" },
+    ],
+    ubc:[
+      { id: 19, name: "UBC Beverage Can Scrap", image: "/ubc.png" },
+      { id: 20, name: "Compressed UBC Bale Scrap", image: "/compressedubc.png" },
+      { id: 21, name: "Mixed Aluminium Can Scrap", image: "/mixedcans.png" },
+      { id: 22, name: "Clean UBC Can Scrap", image: "/cleancans.png" },
     ],
 
-    poultry: [
-      { id: 17, name: "White Eggs", image: "/whiteegg.jpeg" },
-      { id: 18, name: "Frozen Chicken", image: "/frozenchicken.png" },
-      { id: 19, name: "Kadaknath Eggs", image: "/kadaknath.jpeg" },
-      { id: 20, name: "Egg Powder", image: "/powder.png" },
-      { id: 21, name: "Whole Chicken", image: "/wholechicken.png" },
-    ],
+    // agriculture: [
+    //   { id: 15, name: "Rice", image: "/rice.png" },
+    //   { id: 16, name: "Wheat", image: "/wheat.png" },
+    // ],
+
+    // poultry: [
+    //   { id: 17, name: "White Eggs", image: "/whiteegg.jpeg" },
+    //   { id: 18, name: "Frozen Chicken", image: "/frozenchicken.png" },
+    //   { id: 19, name: "Kadaknath Eggs", image: "/kadaknath.jpeg" },
+    //   { id: 20, name: "Egg Powder", image: "/powder.png" },
+    //   { id: 21, name: "Whole Chicken", image: "/wholechicken.png" },
+    // ],
 
     // engineering: [
     //   { id: 22, name: "Industrial Machinery", image: "/machinery.png" },
@@ -79,13 +91,13 @@ Product: ${product.name}`;
     //   { id: 26, name: "Textile Handicrafts", image: "/textiles.png" },
     // ],
 
-    spices:[
-      { id: 27, name: "Turmeric", image: "/turmeric.png" },
-      { id: 28, name: "Red Chili Powder", image: "/chili.png" },
-      { id: 29, name: "Cumin", image: "/cumin.png" },
-      { id: 30, name: "Black Pepper", image: "/blackpepper.png" },
-      { id: 31, name: "Dry Red Chilli", image: "/drychilli.png" },
-    ]
+    // spices:[
+    //   { id: 27, name: "Turmeric", image: "/turmeric.png" },
+    //   { id: 28, name: "Red Chili Powder", image: "/chili.png" },
+    //   { id: 29, name: "Cumin", image: "/cumin.png" },
+    //   { id: 30, name: "Black Pepper", image: "/blackpepper.png" },
+    //   { id: 31, name: "Dry Red Chilli", image: "/drychilli.png" },
+    // ]
   };
 
   const products = allProducts[category] || [];

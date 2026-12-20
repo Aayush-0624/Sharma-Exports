@@ -83,6 +83,19 @@ export default function ProductDetails() {
         Origin: "India"
       }
     },
+    ubc: {
+      title: "UBC Scrap",
+      image: "/ubc.png",
+      description:
+        "High quality UBC scrap suitable for recycling and industrial manufacturing.",
+      specs: {
+        Products: "UBC Beverage Can Scrap, Compressed UBC Bale Scrap, Mixed Aluminium Can Scrap, Clean UBC Can Scrap",
+        MOQ: "25 Tons",
+        Packaging: "Bulk / Pallet",
+        Delivery: "15 - 20 Days",
+        Origin: "India"
+      }
+    },
     poultry: {
       title: "Eggs & Poultry Products",
       image: "/poultry.png",

@@ -17,27 +17,27 @@ export default function Categories() {
       ],
       image: "./aluminium.png",
     },
-    {
-      name: "Agriculture Products",
-      path: "agriculture",
-      items: ["Rice", "Wheat"],
-      image: "./rice.png",
-    },
-    {
-      name: "Eggs & Poultry",
-      path: "poultry",
-      items: [
-        "Table Eggs",
-        "Fertilized Eggs",
-        "Kadaknath Eggs",
-        "Egg Powder",
-        "Whole Chicken",
-        "Frozen Chicken",
-        "Chicken Cuts",
-        "Chicken Feet",
-      ],
-      image: "./poultry.png",
-    },
+    // {
+    //   name: "Agriculture Products",
+    //   path: "agriculture",
+    //   items: ["Rice", "Wheat"],
+    //   image: "./rice.png",
+    // },
+    // {
+    //   name: "Eggs & Poultry",
+    //   path: "poultry",
+    //   items: [
+    //     "Table Eggs",
+    //     "Fertilized Eggs",
+    //     "Kadaknath Eggs",
+    //     "Egg Powder",
+    //     "Whole Chicken",
+    //     "Frozen Chicken",
+    //     "Chicken Cuts",
+    //     "Chicken Feet",
+    //   ],
+    //   image: "./poultry.png",
+    // },
     // {
     //   name: "Engineering Products",
     //   path: "engineering",
@@ -62,6 +62,28 @@ export default function Categories() {
       image: "./copperr.png",
     },
     {
+      name: "UBC Scrap",
+      path: "ubc",
+      items: [
+        "UBC Beverage Can Scrap",
+        "Compressed UBC Bale Scrap",
+        "Mixed Aluminium Can Scrap",
+        "Clean UBC Can Scrap",
+      ],
+      image: "./ubc.png",
+    },
+    {
+      name: "Aluminium Alloys",
+      path: "alloys",
+      items: [
+        "Aluminium Alloy Wheel Scrap",
+        "Aluminium Extrusion Scrap",
+        "Aluminium Sheet Scrap",
+        "Aluminium Casting Scrap",
+      ],
+      image: "./alloys.png",
+    },
+    {
       name: "Brass Scrap",
       path: "brass",
       items: [
@@ -72,18 +94,18 @@ export default function Categories() {
       ],
       image: "./brass1.png",
     },
-    {
-      name: "Spices",
-      path: "spices",
-      items: [
-        "Turmeric",
-        "Cumin",
-        "Red Chilli",
-        "Black Pepper"
-      ],
-      image: "./spices.png",
+    // {
+    //   name: "Spices",
+    //   path: "spices",
+    //   items: [
+    //     "Turmeric",
+    //     "Cumin",
+    //     "Red Chilli",
+    //     "Black Pepper"
+    //   ],
+    //   image: "./spices.png",
 
-    }
+    // }
   ];
 
   return (

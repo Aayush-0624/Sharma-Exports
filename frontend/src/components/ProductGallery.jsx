@@ -1,13 +1,15 @@
 export default function ProductGallery() {
 
   const products = [
-    { img: "/rice.png", name: "Rice" },
-    { img: "/spices.png", name: "Spices" },
+    // { img: "/rice.png", name: "Rice" },
+    // { img: "/spices.png", name: "Spices" },
     // { img: "/textiles.png", name: "Textiles" },
     // { img: "/machinery.png", name: "Machinery" },
-    { img: "/poultry.png", name: "Eggs" },
+    // { img: "/poultry.png", name: "Eggs" },
+    { img: "/alloys.png", name: "Aluminium Alloys" },
+    { img: "/ubc.png", name: "UBC Scrap" },
     { img: "/aluminium.png", name: "Aluminium Ingots" },
-    { img: "/copperr.png", name: "Copper Scrap" },
+    { img: "/copper.png", name: "Copper Scrap" },
     { img: "/brass1.png", name: "Brass Scrap" },
   ];
 

@@ -45,12 +45,14 @@ export default function Footer() {
           <ul className="space-y-2 text-gray-400">
 
             <li>Aluminium Scrap</li>
-            <li>Agriculture Products</li>
+            {/* <li>Agriculture Products</li>
             <li>Spices</li>
-            <li>Poultry Products</li>
-            <li>Engineering Products</li>
-            <li>Handicrafts & Textiles</li>
+            <li>Poultry Products</li> */}
+            {/* <li>Engineering Products</li> */}
+            {/* <li>Handicrafts & Textiles</li> */}
             <li>Brass Scrap</li>
+            <li>UBC Scrap</li>
+            <li>Aluminium Alloys</li>
             <li>Copper Scrap</li>
 
 

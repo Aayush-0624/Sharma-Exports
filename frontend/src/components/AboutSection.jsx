@@ -27,8 +27,8 @@ export default function AboutSection() {
           <p className="text-gray-400 mb-4">
             Sharma Global Exports is a trusted international trading company
             supplying high-quality products to global markets. We specialize in
-            agriculture products, aluminium scrap, spices, poultry products,
-            engineering goods, and textile handicrafts.
+             aluminium scrap, brass scrap, copper scrap, UBC scrap, aluminium alloys
+             .
           </p>
 
           <p className="text-gray-400 mb-6">

@@ -1,15 +1,15 @@
 export default function ProductsSection() {
   const products = [
-    {
-      name: "Basmati Rice",
-      image: "/rice.png",
-      desc: "Premium quality basmati rice exported worldwide."
-    },
-    {
-      name: " Spices",
-      image: "/spices.png",
-      desc: "Authentic Indian spices with rich aroma and flavor."
-    },
+    // {
+    //   name: "Basmati Rice",
+    //   image: "/rice.png",
+    //   desc: "Premium quality basmati rice exported worldwide."
+    // },
+    // {
+    //   name: " Spices",
+    //   image: "/spices.png",
+    //   desc: "Authentic Indian spices with rich aroma and flavor."
+    // },
     // {
     //   name: "Textiles",
     //   image: "/textiles.png",
@@ -20,6 +20,16 @@ export default function ProductsSection() {
     //   image: "/machinery.png",
     //   desc: "Reliable industrial equipment for international trade."
     // }
+    {
+      name: "Aluminium Alloys",
+      image: "/alloys.png",
+      desc: "High quality aluminium alloys suitable for various industrial applications."
+    },
+    {
+      name: "UBC Scrap",
+      image: "/ubc.png",
+      desc: "Used Beverage Can (UBC) scrap for recycling and manufacturing."
+    },
     {
       name: "Copper Scrap",
       image: "/copperr.png",
@@ -40,7 +50,7 @@ export default function ProductsSection() {
         {/* Title */}
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold mb-4">
-            Our Export Products
+            Our Import-Export Products
           </h2>
           <p className="text-gray-400">
             We supply high-quality products to international markets.
