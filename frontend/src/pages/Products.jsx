@@ -56,15 +56,15 @@ Product: ${product.name}`;
     ],
     alloys: [
         { id: 15, name: "Aluminium Alloy Wheel Scrap", image: "/alloys.png" },
-        { id: 16, name: "Aluminium Extrusion Scrap", image: "/extrusion.png" },
-        { id: 17, name: "Aluminium Sheet Scrap", image: "/sheet.png" },
-        { id: 18, name: "Aluminium Casting Scrap", image: "/casting.png" },
+        // { id: 16, name: "Aluminium Extrusion Scrap", image: "/extrusion.png" },
+        // { id: 17, name: "Aluminium Sheet Scrap", image: "/sheet.png" },
+        // { id: 18, name: "Aluminium Casting Scrap", image: "/casting.png" },
     ],
     ubc:[
-      { id: 19, name: "UBC Beverage Can Scrap", image: "/ubc.png" },
-      { id: 20, name: "Compressed UBC Bale Scrap", image: "/compressedubc.png" },
+      // { id: 19, name: "UBC Beverage Can Scrap", image: "/ubc.png" },
+      // { id: 20, name: "Compressed UBC Bale Scrap", image: "/compressedubc.png" },
       { id: 21, name: "Mixed Aluminium Can Scrap", image: "/mixedcans.png" },
-      { id: 22, name: "Clean UBC Can Scrap", image: "/cleancans.png" },
+      // { id: 22, name: "Clean UBC Can Scrap", image: "/cleancans.png" },
     ],
 
     // agriculture: [
